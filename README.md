@@ -346,6 +346,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/Joharliv/LeetCode/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Joharliv/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Joharliv/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0155-min-stack](https://github.com/Joharliv/LeetCode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/Joharliv/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/Joharliv/LeetCode/tree/master/0682-baseball-game) |
@@ -541,6 +542,7 @@
 | [0100-same-tree](https://github.com/Joharliv/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Joharliv/LeetCode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Joharliv/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Joharliv/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [3310-remove-methods-from-project](https://github.com/Joharliv/LeetCode/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
 |  |
@@ -584,6 +586,7 @@
 | [0100-same-tree](https://github.com/Joharliv/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Joharliv/LeetCode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Joharliv/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Joharliv/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Joharliv/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 ## Binary Search Tree
 |  |
@@ -596,6 +599,7 @@
 | [0100-same-tree](https://github.com/Joharliv/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Joharliv/LeetCode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Joharliv/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Joharliv/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Joharliv/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 ## Bracket Sequences
 |  |
