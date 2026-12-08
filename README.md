@@ -543,6 +543,7 @@
 | [0100-same-tree](https://github.com/Joharliv/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Joharliv/LeetCode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Joharliv/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/Joharliv/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Joharliv/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Joharliv/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0404-sum-of-left-leaves](https://github.com/Joharliv/LeetCode/tree/master/0404-sum-of-left-leaves) |
@@ -557,6 +558,7 @@
 | [0100-same-tree](https://github.com/Joharliv/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Joharliv/LeetCode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Joharliv/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/Joharliv/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Joharliv/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Joharliv/LeetCode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Joharliv/LeetCode/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -597,6 +599,7 @@
 | [0100-same-tree](https://github.com/Joharliv/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Joharliv/LeetCode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Joharliv/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/Joharliv/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Joharliv/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Joharliv/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0404-sum-of-left-leaves](https://github.com/Joharliv/LeetCode/tree/master/0404-sum-of-left-leaves) |
@@ -618,6 +621,7 @@
 | [0100-same-tree](https://github.com/Joharliv/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Joharliv/LeetCode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Joharliv/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/Joharliv/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Joharliv/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Joharliv/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0404-sum-of-left-leaves](https://github.com/Joharliv/LeetCode/tree/master/0404-sum-of-left-leaves) |
