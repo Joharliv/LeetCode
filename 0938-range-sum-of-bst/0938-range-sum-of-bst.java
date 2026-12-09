@@ -15,24 +15,18 @@
  */
 class Solution {
     public int rangeSumBST(TreeNode root, int low, int high) {
-        int sum = 0;
-        Queue<TreeNode> q = new LinkedList<>();
-        q.add(root);
+        if(root == null) return 0;
 
-        while(!q.isEmpty()){
-            int level = q.size();
-            for(int i = 0;i<level;i++){
-                TreeNode curr = q.poll();
-
-                if(curr.val >= low && curr.val <= high){
-                    sum += curr.val;
-                }
-
-                if(curr.left != null) q.add(curr.left);
-                if(curr.right != null) q.add(curr.right);
-            }
+        if(root.val < low){
+            return rangeSumBST(root.right , low , high);
         }
-        return sum;
+        if(root.val > high){
+            return rangeSumBST(root.left , low , high);
+        }
+
+        return root.val+
+               rangeSumBST(root.left , low , high) + 
+               rangeSumBST(root.right, low , high);
 
     }
 }
