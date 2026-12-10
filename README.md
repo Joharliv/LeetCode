@@ -554,6 +554,7 @@
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/Joharliv/LeetCode/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Joharliv/LeetCode/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0938-range-sum-of-bst](https://github.com/Joharliv/LeetCode/tree/master/0938-range-sum-of-bst) |
+| [0993-cousins-in-binary-tree](https://github.com/Joharliv/LeetCode/tree/master/0993-cousins-in-binary-tree) |
 | [3310-remove-methods-from-project](https://github.com/Joharliv/LeetCode/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
 |  |
@@ -567,6 +568,7 @@
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/Joharliv/LeetCode/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Joharliv/LeetCode/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Joharliv/LeetCode/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0993-cousins-in-binary-tree](https://github.com/Joharliv/LeetCode/tree/master/0993-cousins-in-binary-tree) |
 | [3310-remove-methods-from-project](https://github.com/Joharliv/LeetCode/tree/master/3310-remove-methods-from-project) |
 ## Graph Theory
 |  |
@@ -615,6 +617,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/Joharliv/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Joharliv/LeetCode/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0938-range-sum-of-bst](https://github.com/Joharliv/LeetCode/tree/master/0938-range-sum-of-bst) |
+| [0993-cousins-in-binary-tree](https://github.com/Joharliv/LeetCode/tree/master/0993-cousins-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/Joharliv/LeetCode/tree/master/2236-root-equals-sum-of-children) |
 ## Binary Search Tree
 |  |
@@ -642,6 +645,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/Joharliv/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Joharliv/LeetCode/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0938-range-sum-of-bst](https://github.com/Joharliv/LeetCode/tree/master/0938-range-sum-of-bst) |
+| [0993-cousins-in-binary-tree](https://github.com/Joharliv/LeetCode/tree/master/0993-cousins-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/Joharliv/LeetCode/tree/master/2236-root-equals-sum-of-children) |
 ## Bracket Sequences
 |  |
